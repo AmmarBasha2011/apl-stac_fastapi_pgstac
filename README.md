@@ -24,7 +24,7 @@ pip install stac-fastapi-pgstac
 
 ## الكلمات اللي بتضيفها
 
-**412 عنصراً عربياً** (الدوال: 353، الثوابت: 59).
+**398 عنصراً عربياً** (الدوال: 340، الثوابت: 58).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -107,19 +107,6 @@ pip install stac-fastapi-pgstac
 | `ستاك_فاستابي_أنواع_يكستينسيون_ابي_يكستينسيون_ريجيستير` | `stac_fastapi.types.extension.ApiExtension.register` | دالة |
 | `ستاك_فاستابي_ابي_إعداد_أضف_ونس` | `stac_fastapi.api.config.AddOns` | دالة |
 | `ستاك_فاستابي_ابي_إعداد_ابي_يكستينسيونس` | `stac_fastapi.api.config.ApiExtensions` | دالة |
-| `ستاك_فاستابي_ابي_اب_ستاك_ابي` | `stac_fastapi.api.app.StacApi` | دالة |
-| `ستاك_فاستابي_ابي_اب_ستاك_ابي_أضف_راوت_ديبيندينسيس` | `stac_fastapi.api.app.StacApi.add_route_dependencies` | دالة |
-| `ستاك_فاستابي_ابي_اب_ستاك_ابي_أضف_هيلث_تشيك` | `stac_fastapi.api.app.StacApi.add_health_check` | دالة |
-| `ستاك_فاستابي_ابي_اب_ستاك_ابي_جلب_يكستينسيون` | `stac_fastapi.api.app.StacApi.get_extension` | دالة |
-| `ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_بوست_سيرتش` | `stac_fastapi.api.app.StacApi.register_post_search` | دالة |
-| `ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_جلب_سيرتش` | `stac_fastapi.api.app.StacApi.register_get_search` | دالة |
-| `ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_جلب_عنصر` | `stac_fastapi.api.app.StacApi.register_get_item` | دالة |
-| `ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_جلب_عنصر_كوليكتيون` | `stac_fastapi.api.app.StacApi.register_get_item_collection` | دالة |
-| `ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_جلب_كوليكتيون` | `stac_fastapi.api.app.StacApi.register_get_collection` | دالة |
-| `ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_جلب_كوليكتيونس` | `stac_fastapi.api.app.StacApi.register_get_collections` | دالة |
-| `ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_كور` | `stac_fastapi.api.app.StacApi.register_core` | دالة |
-| `ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_كونفورمانك_كلاسيس` | `stac_fastapi.api.app.StacApi.register_conformance_classes` | دالة |
-| `ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_لاندينج_باج` | `stac_fastapi.api.app.StacApi.register_landing_page` | دالة |
 | `ستاك_فاستابي_ابي_راوتيس_أضف_ديريكت_ريسبونس` | `stac_fastapi.api.routes.add_direct_response` | دالة |
 | `ستاك_فاستابي_ابي_راوتيس_أضف_راوت_ديبيندينسيس` | `stac_fastapi.api.routes.add_route_dependencies` | دالة |
 | `ستاك_فاستابي_ابي_راوتيس_إنشاء_اسينك_يندبوينت` | `stac_fastapi.api.routes.create_async_endpoint` | دالة |
@@ -390,7 +377,6 @@ pip install stac-fastapi-pgstac
 | `ستاك_فاستابي_أنواع_كونفورمانك_STAC_كونفورمانك_كلاسيس_ITEM_سيرتش` | `stac_fastapi.types.conformance.STACConformanceClasses.ITEM_SEARCH` | ثابت |
 | `ستاك_فاستابي_أنواع_كونفورمانك_STAC_كونفورمانك_كلاسيس_OGC_API_FEAT` | `stac_fastapi.types.conformance.STACConformanceClasses.OGC_API_FEAT` | ثابت |
 | `ستاك_فاستابي_أنواع_كونفورمانك_STAC_كونفورمانك_كلاسيس_كوليكتيونس` | `stac_fastapi.types.conformance.STACConformanceClasses.COLLECTIONS` | ثابت |
-| `ستاك_فاستابي_ابي_اب_STAC_فيرسيون` | `stac_fastapi.api.app.STAC_VERSION` | ثابت |
 | `ستاك_فاستابي_ابي_راوتيس_HTTP_204_NO_كونتينت` | `stac_fastapi.api.routes.HTTP_204_NO_CONTENT` | ثابت |
 | `ستاك_فاستابي_ابي_ميتريكس_TYPE_تشيكينج` | `stac_fastapi.api.metrics.TYPE_CHECKING` | ثابت |
 | `ستاك_فاستابي_ابي_ميدليوار_HTTPS_PORT` | `stac_fastapi.api.middleware.HTTPS_PORT` | ثابت |
