@@ -1,0 +1,121 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "ستاك_فاستابي_ابي_اب_ستاك_ابي",
+   "path": "stac_fastapi.api.app.StacApi"
+  },
+  {
+   "name": "ستاك_فاستابي_ابي_اب_ستاك_ابي_أضف_راوت_ديبيندينسيس",
+   "path": "stac_fastapi.api.app.StacApi.add_route_dependencies"
+  },
+  {
+   "name": "ستاك_فاستابي_ابي_اب_ستاك_ابي_أضف_هيلث_تشيك",
+   "path": "stac_fastapi.api.app.StacApi.add_health_check"
+  },
+  {
+   "name": "ستاك_فاستابي_ابي_اب_ستاك_ابي_جلب_يكستينسيون",
+   "path": "stac_fastapi.api.app.StacApi.get_extension"
+  },
+  {
+   "name": "ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_بوست_سيرتش",
+   "path": "stac_fastapi.api.app.StacApi.register_post_search"
+  },
+  {
+   "name": "ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_جلب_سيرتش",
+   "path": "stac_fastapi.api.app.StacApi.register_get_search"
+  },
+  {
+   "name": "ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_جلب_عنصر",
+   "path": "stac_fastapi.api.app.StacApi.register_get_item"
+  },
+  {
+   "name": "ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_جلب_عنصر_كوليكتيون",
+   "path": "stac_fastapi.api.app.StacApi.register_get_item_collection"
+  },
+  {
+   "name": "ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_جلب_كوليكتيون",
+   "path": "stac_fastapi.api.app.StacApi.register_get_collection"
+  },
+  {
+   "name": "ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_جلب_كوليكتيونس",
+   "path": "stac_fastapi.api.app.StacApi.register_get_collections"
+  },
+  {
+   "name": "ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_كور",
+   "path": "stac_fastapi.api.app.StacApi.register_core"
+  },
+  {
+   "name": "ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_كونفورمانك_كلاسيس",
+   "path": "stac_fastapi.api.app.StacApi.register_conformance_classes"
+  },
+  {
+   "name": "ستاك_فاستابي_ابي_اب_ستاك_ابي_ريجيستير_لاندينج_باج",
+   "path": "stac_fastapi.api.app.StacApi.register_landing_page"
+  },
+  {
+   "name": "ستاك_فاستابي_ابي_اب_STAC_فيرسيون",
+   "path": "stac_fastapi.api.app.STAC_VERSION"
+  }
+ ],
+ "words_after": 398,
+ "funcs": 340,
+ "consts": 58,
+ "import_modules": [
+  "stac_fastapi",
+  "stac_fastapi.api.config",
+  "stac_fastapi.api.errors",
+  "stac_fastapi.api.metrics",
+  "stac_fastapi.api.middleware",
+  "stac_fastapi.api.models",
+  "stac_fastapi.api.openapi",
+  "stac_fastapi.api.routes",
+  "stac_fastapi.extensions.aggregation.aggregation",
+  "stac_fastapi.extensions.aggregation.client",
+  "stac_fastapi.extensions.aggregation.request",
+  "stac_fastapi.extensions.aggregation.types",
+  "stac_fastapi.extensions.bulk_transactions.bulk_transactions",
+  "stac_fastapi.extensions.collection_search.client",
+  "stac_fastapi.extensions.collection_search.collection_search",
+  "stac_fastapi.extensions.collection_search.request",
+  "stac_fastapi.extensions.fields.fields",
+  "stac_fastapi.extensions.fields.request",
+  "stac_fastapi.extensions.filter.client",
+  "stac_fastapi.extensions.filter.filter",
+  "stac_fastapi.extensions.filter.request",
+  "stac_fastapi.extensions.free_text.free_text",
+  "stac_fastapi.extensions.free_text.request",
+  "stac_fastapi.extensions.pagination.offset_pagination",
+  "stac_fastapi.extensions.pagination.pagination",
+  "stac_fastapi.extensions.pagination.request",
+  "stac_fastapi.extensions.pagination.token_pagination",
+  "stac_fastapi.extensions.query.query",
+  "stac_fastapi.extensions.query.request",
+  "stac_fastapi.extensions.sort.client",
+  "stac_fastapi.extensions.sort.request",
+  "stac_fastapi.extensions.sort.sort",
+  "stac_fastapi.extensions.transaction.client",
+  "stac_fastapi.extensions.transaction.request",
+  "stac_fastapi.extensions.transaction.transaction",
+  "stac_fastapi.pgstac.app",
+  "stac_fastapi.pgstac.config",
+  "stac_fastapi.pgstac.core",
+  "stac_fastapi.pgstac.db",
+  "stac_fastapi.pgstac.extensions.filter",
+  "stac_fastapi.pgstac.extensions.free_text",
+  "stac_fastapi.pgstac.extensions.query",
+  "stac_fastapi.pgstac.models.extensions",
+  "stac_fastapi.pgstac.models.links",
+  "stac_fastapi.pgstac.transactions",
+  "stac_fastapi.pgstac.utils",
+  "stac_fastapi.types.config",
+  "stac_fastapi.types.conformance",
+  "stac_fastapi.types.core",
+  "stac_fastapi.types.errors",
+  "stac_fastapi.types.extension",
+  "stac_fastapi.types.links",
+  "stac_fastapi.types.requests",
+  "stac_fastapi.types.rfc3339",
+  "stac_fastapi.types.search",
+  "stac_fastapi.types.stac"
+ ]
+}
